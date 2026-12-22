@@ -2,6 +2,10 @@
 
 Rocket is a Slingshot-style application launcher for KDE Plasma 6. It started from EliverLara's Andromeda Launcher, based on its `plasma6` branch, and was reworked with Codex through an extended round of tweaking and testing.
 
+| Grid view | List view with categories |
+| --- | --- |
+| ![Rocket grid view](images/preview.png) | ![Rocket list view](images/preview2.png) |
+
 ## What Rocket does
 
 - Grid view with pages, and list view with categories and app descriptions.
